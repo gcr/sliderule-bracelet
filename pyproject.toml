@@ -1,0 +1,13 @@
+[project]
+name = "sr-py"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "build123d>=0.10.0",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "ocp-vscode~=3.0.1",
+    "tqdm>=4.67.3",
+]
